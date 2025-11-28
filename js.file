@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Science Department - KL University</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+    header p {
+      margin: 5px 0;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+      background-color: white;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    h2 {
+      color: #003366;
+    }
+    ul {
+      list-style: disc;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 5px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px 0;
+      background-color: #003366;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Computer Science & Engineering</h1>
+    <p>Head: Dr. Himesh Tummala</p>
+    <p>Contact: cse@kluniversity.in | Phone: +91 9876543210</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About the Department</h2>
+      <p>
+        The CSE department at KL University focuses on cutting-edge research and high-quality education in Computer Science, Software Engineering, and Artificial Intelligence.
+      </p>
+    </section>
+
+    <section>
+      <h2>Courses Offered</h2>
+      <ul>
+        <li>B.Tech in Computer Science</li>
+        <li>M.Tech in Data Science</li>
+        <li>PhD in Artificial Intelligence</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Faculty Members</h2>
+      <ul>
+        <li>Dr. Himesh Tummala - Professor & HOD</li>
+        <li>Dr. Anita Sharma - Associate Professor</li>
+        <li>Mr. Rajesh Kumar - Assistant Professor</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 KL University - All Rights Reserved
+  </footer>
+
+</body>
+</html>
